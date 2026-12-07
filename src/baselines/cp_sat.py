@@ -122,7 +122,9 @@ def solve_cp_sat(
 
     lots, machine_ids = _build_instance(config, seed, n_lots)
     # Horizon bound
-    horizon = sum(op["proc"] for lot in lots for op in lot["ops"]) + sum(l["release"] for l in lots)
+    horizon = sum(op["proc"] for lot in lots for op in lot["ops"]) + sum(
+        lot["release"] for lot in lots
+    )
     horizon = int(horizon + 50)
 
     model = cp_model.CpModel()

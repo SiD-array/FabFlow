@@ -22,7 +22,7 @@ def make_action_space(n_lots: int) -> spaces.Discrete:
 def valid_lot_ids(sim: "FabSimulator") -> list[int]:
     if sim.pending_machine is None:
         return []
-    return [l.lot_id for l in sim.pending_lots]
+    return [lot.lot_id for lot in sim.pending_lots]
 
 
 def action_mask(sim: "FabSimulator", n_lots: int) -> np.ndarray:

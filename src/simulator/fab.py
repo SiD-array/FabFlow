@@ -261,7 +261,7 @@ class FabSimulator:
         if not lot.is_done:
             self._enqueue_lot(lot)
 
-        if all(l.is_done for l in self.lots):
+        if all(lot.is_done for lot in self.lots):
             self.done = True
 
     def _machine_process(self, machine: Machine):
@@ -277,7 +277,7 @@ class FabSimulator:
             elig = self.eligible_lots_for_machine(machine)
             if not elig:
                 yield self.env.timeout(0.5)
-                if all(l.is_done for l in self.lots):
+                if all(lot.is_done for lot in self.lots):
                     self.done = True
                     return
                 continue
@@ -303,7 +303,7 @@ class FabSimulator:
             if self.env.now >= self.horizon or self.done:
                 self.done = True
                 return
-            if all(l.is_done for l in self.lots):
+            if all(lot.is_done for lot in self.lots):
                 self.done = True
                 return
 
@@ -356,11 +356,11 @@ class FabSimulator:
         assert self.env is not None
         limit = float(until or self.horizon)
         # Step until all lots complete (or horizon) so KPIs are not diluted by idle tail time
-        while self.env.now < limit and not self.done and not all(l.is_done for l in self.lots):
+        while self.env.now < limit and not self.done and not all(lot.is_done for lot in self.lots):
             if self.env.peek() is None or self.env.peek() > limit:
                 break
             self.env.step()
-        if all(l.is_done for l in self.lots):
+        if all(lot.is_done for lot in self.lots):
             self.done = True
         return self.collect_results()
 
@@ -388,7 +388,7 @@ class FabSimulator:
         while self.env.now < self.horizon and not self.done:
             if self._has_pending_decision():
                 return True
-            if all(l.is_done for l in self.lots):
+            if all(lot.is_done for lot in self.lots):
                 self.done = True
                 return False
 
@@ -420,7 +420,7 @@ class FabSimulator:
         """Apply lot selection for the pending machine; returns False if invalid."""
         if not self._has_pending_decision():
             return False
-        elig_ids = {l.lot_id for l in self.pending_lots}
+        elig_ids = {lot.lot_id for lot in self.pending_lots}
         if lot_id not in elig_ids:
             return False
         self.chosen_lot_id = lot_id
@@ -444,19 +444,22 @@ class FabSimulator:
     # ----------------------------------------------------------------- results
     def collect_results(self) -> SimulationResult:
         assert self.env is not None
-        completed = [l for l in self.lots if l.is_done]
+        completed = [lot for lot in self.lots if lot.is_done]
         n_completed = len(completed)
-        makespan = max((l.completion_time or 0.0) for l in completed) if completed else self.env.now
+        makespan = (
+            max((lot.completion_time or 0.0) for lot in completed) if completed else self.env.now
+        )
         # Use makespan (or now if none completed) — avoid diluting KPIs with post-completion idle time
         horizon = max(makespan, 1e-6)
 
-
-        mean_tard = float(np.mean([l.tardiness() for l in completed])) if completed else 0.0
-        wtard = float(np.sum([l.weighted_tardiness() for l in completed])) if completed else 0.0
-        mean_flow = float(np.mean([l.flow_time() for l in completed])) if completed else 0.0
-        mean_wait = float(np.mean([l.waiting_time for l in completed])) if completed else 0.0
+        mean_tard = float(np.mean([lot.tardiness() for lot in completed])) if completed else 0.0
+        wtard = (
+            float(np.sum([lot.weighted_tardiness() for lot in completed])) if completed else 0.0
+        )
+        mean_flow = float(np.mean([lot.flow_time() for lot in completed])) if completed else 0.0
+        mean_wait = float(np.mean([lot.waiting_time for lot in completed])) if completed else 0.0
         on_time = (
-            float(np.mean([1.0 if l.tardiness() <= 0 else 0.0 for l in completed]))
+            float(np.mean([1.0 if lot.tardiness() <= 0 else 0.0 for lot in completed]))
             if completed
             else 0.0
         )
@@ -466,20 +469,20 @@ class FabSimulator:
 
         records = [
             {
-                "lot_id": l.lot_id,
-                "family": l.family,
-                "priority": l.priority,
-                "release_time": l.release_time,
-                "due_date": l.due_date,
-                "completion_time": l.completion_time,
-                "tardiness": l.tardiness(),
-                "weighted_tardiness": l.weighted_tardiness(),
-                "flow_time": l.flow_time(),
-                "waiting_time": l.waiting_time,
-                "completed": l.is_done,
-                "n_ops": len(l.operations),
+                "lot_id": lot.lot_id,
+                "family": lot.family,
+                "priority": lot.priority,
+                "release_time": lot.release_time,
+                "due_date": lot.due_date,
+                "completion_time": lot.completion_time,
+                "tardiness": lot.tardiness(),
+                "weighted_tardiness": lot.weighted_tardiness(),
+                "flow_time": lot.flow_time(),
+                "waiting_time": lot.waiting_time,
+                "completed": lot.is_done,
+                "n_ops": len(lot.operations),
             }
-            for l in self.lots
+            for lot in self.lots
         ]
 
         return SimulationResult(
@@ -504,7 +507,7 @@ class FabSimulator:
         assert self.env is not None
         return {
             "time": float(self.env.now),
-            "done": self.done or all(l.is_done for l in self.lots),
+            "done": self.done or all(lot.is_done for lot in self.lots),
             "lots": self.lots,
             "machines": self.machines,
             "pending_machine": self.pending_machine,

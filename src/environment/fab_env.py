@@ -99,9 +99,7 @@ class FabSchedulingEnv(gym.Env):
         action = int(action)
         mask = self.action_masks()
 
-        invalid = False
         if action < 0 or action >= self.n_lots or not mask[action]:
-            invalid = True
             # If mask has any valid action, treat as invalid penalty without advancing
             if mask.any():
                 obs = build_observation(self.sim)
@@ -119,7 +117,7 @@ class FabSchedulingEnv(gym.Env):
         valid, needs_decision = self.sim.step_interactive(action)
         reward = self.reward_calc.step_reward(self.sim, invalid_action=not valid)
 
-        terminated = bool(self.sim.done or all(l.is_done for l in self.sim.lots))
+        terminated = bool(self.sim.done or all(lot.is_done for lot in self.sim.lots))
         truncated = self._step_count >= self._max_steps or (
             self.sim.env is not None and self.sim.env.now >= self.sim.horizon
         )
@@ -152,6 +150,6 @@ class FabSchedulingEnv(gym.Env):
             return
         print(
             f"t={self.sim.env.now:.1f} completed="
-            f"{sum(1 for l in self.sim.lots if l.is_done)}/{len(self.sim.lots)} "
+            f"{sum(1 for lot in self.sim.lots if lot.is_done)}/{len(self.sim.lots)} "
             f"pending={self.sim.pending_machine.machine_id if self.sim.pending_machine else None}"
         )

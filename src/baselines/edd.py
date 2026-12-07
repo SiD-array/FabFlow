@@ -13,4 +13,4 @@ if TYPE_CHECKING:
 def edd_policy(sim: "FabSimulator", machine: "Machine", eligible: list["Lot"]) -> Optional["Lot"]:
     if not eligible:
         return None
-    return min(eligible, key=lambda l: (l.due_date, -l.priority, l.lot_id))
+    return min(eligible, key=lambda lot: (lot.due_date, -lot.priority, lot.lot_id))

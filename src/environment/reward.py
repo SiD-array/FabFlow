@@ -51,7 +51,7 @@ class RewardCalculator:
         self.prev_util_proxy = 0.0
 
     def _current_stats(self, sim: FabSimulator) -> dict[str, float]:
-        completed = [l for l in sim.lots if l.is_done]
+        completed = [lot for lot in sim.lots if lot.is_done]
         # Potential tardiness for unfinished lots (optimistic lower bound using now)
         assert sim.env is not None
         now = sim.env.now

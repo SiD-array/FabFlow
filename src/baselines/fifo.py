@@ -13,4 +13,4 @@ if TYPE_CHECKING:
 def fifo_policy(sim: "FabSimulator", machine: "Machine", eligible: list["Lot"]) -> Optional["Lot"]:
     if not eligible:
         return None
-    return min(eligible, key=lambda l: (l.arrival_to_queue, l.lot_id))
+    return min(eligible, key=lambda lot: (lot.arrival_to_queue, lot.lot_id))

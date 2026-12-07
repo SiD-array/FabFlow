@@ -10,10 +10,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.agents.train_dqn import train_dqn
-from src.agents.train_ppo import train_maskable_ppo
-from src.utils.config import load_config
-from src.utils.logging import get_logger
+from src.agents.train_dqn import train_dqn  # noqa: E402
+from src.agents.train_ppo import train_maskable_ppo  # noqa: E402
+from src.utils.config import load_config  # noqa: E402
+from src.utils.logging import get_logger  # noqa: E402
 
 logger = get_logger(__name__)
 

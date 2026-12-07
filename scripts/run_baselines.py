@@ -11,10 +11,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.agents.policies import run_heuristic
-from src.baselines.cp_sat import solve_cp_sat
-from src.utils.config import load_config
-from src.utils.logging import get_logger
+from src.agents.policies import run_heuristic  # noqa: E402
+from src.baselines.cp_sat import solve_cp_sat  # noqa: E402
+from src.utils.config import load_config  # noqa: E402
+from src.utils.logging import get_logger  # noqa: E402
 
 logger = get_logger(__name__)
 
