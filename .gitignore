@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Tools / IDE
+.idea/
+.vscode/
+*.swp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ML artifacts (keep directory placeholders via .gitkeep where needed)
+models/*.zip
+models/**/*
+!models/.gitkeep
+results/ppo_logs/
+results/dqn_logs/
+mlruns/
+runs/
+wandb/
+*.pt
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dashboard
+dashboard/node_modules/
+dashboard/dist/

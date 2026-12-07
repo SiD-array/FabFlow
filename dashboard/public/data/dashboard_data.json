@@ -1,0 +1,1608 @@
+{
+  "summary": [
+    {
+      "policy": "fifo",
+      "metric": "mean_tardiness",
+      "mean": 28.99386674566868,
+      "std": 4.05712946484595,
+      "ci_low": 23.95627515311775,
+      "ci_high": 34.03145833821961,
+      "n": 5.0
+    },
+    {
+      "policy": "fifo",
+      "metric": "weighted_tardiness",
+      "mean": 658.7805023605753,
+      "std": 54.71113349358049,
+      "ci_low": 590.8476576006761,
+      "ci_high": 726.7133471204744,
+      "n": 5.0
+    },
+    {
+      "policy": "fifo",
+      "metric": "mean_flow_time",
+      "mean": 65.42370566115432,
+      "std": 5.766008300559584,
+      "ci_low": 58.2642607410054,
+      "ci_high": 72.58315058130323,
+      "n": 5.0
+    },
+    {
+      "policy": "fifo",
+      "metric": "makespan",
+      "mean": 108.98550597453729,
+      "std": 8.982518302777617,
+      "ci_low": 97.83223638477192,
+      "ci_high": 120.13877556430266,
+      "n": 5.0
+    },
+    {
+      "policy": "fifo",
+      "metric": "throughput",
+      "mean": 9.22566047592675,
+      "std": 0.7618347481501805,
+      "ci_low": 8.279717696568037,
+      "ci_high": 10.171603255285463,
+      "n": 5.0
+    },
+    {
+      "policy": "fifo",
+      "metric": "mean_utilization",
+      "mean": 0.4388367185900308,
+      "std": 0.026254963947968956,
+      "ci_low": 0.4062368750816999,
+      "ci_high": 0.4714365620983617,
+      "n": 5.0
+    },
+    {
+      "policy": "fifo",
+      "metric": "on_time_rate",
+      "mean": 0.02,
+      "std": 0.044721359549995794,
+      "ci_low": -0.03552890210395597,
+      "ci_high": 0.07552890210395598,
+      "n": 5.0
+    },
+    {
+      "policy": "fifo",
+      "metric": "mean_waiting_time",
+      "mean": 24.332018126652436,
+      "std": 4.158131280476359,
+      "ci_low": 19.169016215880013,
+      "ci_high": 29.495020037424858,
+      "n": 5.0
+    },
+    {
+      "policy": "spt",
+      "metric": "mean_tardiness",
+      "mean": 24.049214471762912,
+      "std": 4.312678657687948,
+      "ci_low": 18.69431664669004,
+      "ci_high": 29.404112296835784,
+      "n": 5.0
+    },
+    {
+      "policy": "spt",
+      "metric": "weighted_tardiness",
+      "mean": 547.4766489857196,
+      "std": 55.30770935856163,
+      "ci_low": 478.80305745207613,
+      "ci_high": 616.1502405193631,
+      "n": 5.0
+    },
+    {
+      "policy": "spt",
+      "metric": "mean_flow_time",
+      "mean": 60.47515342060176,
+      "std": 5.2781313320581145,
+      "ci_low": 53.921487767793906,
+      "ci_high": 67.02881907340961,
+      "n": 5.0
+    },
+    {
+      "policy": "spt",
+      "metric": "makespan",
+      "mean": 118.4223024041972,
+      "std": 11.111893515467344,
+      "ci_low": 104.62506427416751,
+      "ci_high": 132.2195405342269,
+      "n": 5.0
+    },
+    {
+      "policy": "spt",
+      "metric": "throughput",
+      "mean": 8.50038580755049,
+      "std": 0.7476009377880892,
+      "ci_low": 7.572116638075646,
+      "ci_high": 9.428654977025335,
+      "n": 5.0
+    },
+    {
+      "policy": "spt",
+      "metric": "mean_utilization",
+      "mean": 0.4044757787020994,
+      "std": 0.03274290689761505,
+      "ci_low": 0.363820090010793,
+      "ci_high": 0.44513146739340576,
+      "n": 5.0
+    },
+    {
+      "policy": "spt",
+      "metric": "on_time_rate",
+      "mean": 0.04,
+      "std": 0.05477225575051662,
+      "ci_low": -0.028008738065825704,
+      "ci_high": 0.1080087380658257,
+      "n": 5.0
+    },
+    {
+      "policy": "spt",
+      "metric": "mean_waiting_time",
+      "mean": 19.77295076762439,
+      "std": 3.9926326052667824,
+      "ci_low": 14.815442603610117,
+      "ci_high": 24.730458931638665,
+      "n": 5.0
+    },
+    {
+      "policy": "edd",
+      "metric": "mean_tardiness",
+      "mean": 24.049214471762912,
+      "std": 4.312678657687948,
+      "ci_low": 18.69431664669004,
+      "ci_high": 29.404112296835784,
+      "n": 5.0
+    },
+    {
+      "policy": "edd",
+      "metric": "weighted_tardiness",
+      "mean": 547.4766489857196,
+      "std": 55.30770935856163,
+      "ci_low": 478.80305745207613,
+      "ci_high": 616.1502405193631,
+      "n": 5.0
+    },
+    {
+      "policy": "edd",
+      "metric": "mean_flow_time",
+      "mean": 60.47515342060176,
+      "std": 5.2781313320581145,
+      "ci_low": 53.921487767793906,
+      "ci_high": 67.02881907340961,
+      "n": 5.0
+    },
+    {
+      "policy": "edd",
+      "metric": "makespan",
+      "mean": 118.4223024041972,
+      "std": 11.111893515467344,
+      "ci_low": 104.62506427416751,
+      "ci_high": 132.2195405342269,
+      "n": 5.0
+    },
+    {
+      "policy": "edd",
+      "metric": "throughput",
+      "mean": 8.50038580755049,
+      "std": 0.7476009377880892,
+      "ci_low": 7.572116638075646,
+      "ci_high": 9.428654977025335,
+      "n": 5.0
+    },
+    {
+      "policy": "edd",
+      "metric": "mean_utilization",
+      "mean": 0.4044757787020994,
+      "std": 0.03274290689761505,
+      "ci_low": 0.363820090010793,
+      "ci_high": 0.44513146739340576,
+      "n": 5.0
+    },
+    {
+      "policy": "edd",
+      "metric": "on_time_rate",
+      "mean": 0.04,
+      "std": 0.05477225575051662,
+      "ci_low": -0.028008738065825704,
+      "ci_high": 0.1080087380658257,
+      "n": 5.0
+    },
+    {
+      "policy": "edd",
+      "metric": "mean_waiting_time",
+      "mean": 19.77295076762439,
+      "std": 3.9926326052667824,
+      "ci_low": 14.815442603610117,
+      "ci_high": 24.730458931638665,
+      "n": 5.0
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "mean_tardiness",
+      "mean": 33.51127417327442,
+      "std": 10.162672617830044,
+      "ci_low": 20.892649458183634,
+      "ci_high": 46.12989888836521,
+      "n": 5.0
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "weighted_tardiness",
+      "mean": 746.190224725968,
+      "std": 191.34553794546946,
+      "ci_low": 508.60335904214594,
+      "ci_high": 983.7770904097902,
+      "n": 5.0
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "mean_flow_time",
+      "mean": 69.94111308876006,
+      "std": 10.439621645702632,
+      "ci_low": 56.97861073642235,
+      "ci_high": 82.90361544109777,
+      "n": 5.0
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "makespan",
+      "mean": 128.44347685185022,
+      "std": 17.085610925180543,
+      "ci_low": 107.2288888787366,
+      "ci_high": 149.65806482496384,
+      "n": 5.0
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "throughput",
+      "mean": 7.881615144359299,
+      "std": 0.9044904146741922,
+      "ci_low": 6.758541959737959,
+      "ci_high": 9.004688328980638,
+      "n": 5.0
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "mean_utilization",
+      "mean": 0.37498478532328405,
+      "std": 0.048457953236711475,
+      "ci_low": 0.31481628936261774,
+      "ci_high": 0.43515328128395037,
+      "n": 5.0
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "on_time_rate",
+      "mean": 0.02,
+      "std": 0.044721359549995794,
+      "ci_low": -0.03552890210395597,
+      "ci_high": 0.07552890210395598,
+      "n": 5.0
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "mean_waiting_time",
+      "mean": 28.998403447659417,
+      "std": 9.245713324326715,
+      "ci_low": 17.51833407513007,
+      "ci_high": 40.47847282018876,
+      "n": 5.0
+    },
+    {
+      "policy": "dqn",
+      "metric": "mean_tardiness",
+      "mean": 30.242566795681302,
+      "std": 4.580472989636576,
+      "ci_low": 24.555158389704793,
+      "ci_high": 35.92997520165781,
+      "n": 5.0
+    },
+    {
+      "policy": "dqn",
+      "metric": "weighted_tardiness",
+      "mean": 663.6328470203098,
+      "std": 78.29774859492734,
+      "ci_low": 566.413351449579,
+      "ci_high": 760.8523425910406,
+      "n": 5.0
+    },
+    {
+      "policy": "dqn",
+      "metric": "mean_flow_time",
+      "mean": 66.67456679568129,
+      "std": 5.15607160123016,
+      "ci_low": 60.272458316272946,
+      "ci_high": 73.07667527508963,
+      "n": 5.0
+    },
+    {
+      "policy": "dqn",
+      "metric": "makespan",
+      "mean": 118.84662796872313,
+      "std": 10.113351750154473,
+      "ci_low": 106.28924319938527,
+      "ci_high": 131.404012738061,
+      "n": 5.0
+    },
+    {
+      "policy": "dqn",
+      "metric": "throughput",
+      "mean": 8.461802291635225,
+      "std": 0.7000488117199796,
+      "ci_low": 7.592576885137199,
+      "ci_high": 9.331027698133251,
+      "n": 5.0
+    },
+    {
+      "policy": "dqn",
+      "metric": "mean_utilization",
+      "mean": 0.4023407061429817,
+      "std": 0.03587699979077851,
+      "ci_low": 0.3577935271392079,
+      "ci_high": 0.4468878851467554,
+      "n": 5.0
+    },
+    {
+      "policy": "dqn",
+      "metric": "on_time_rate",
+      "mean": 0.0,
+      "std": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 5.0
+    },
+    {
+      "policy": "dqn",
+      "metric": "mean_waiting_time",
+      "mean": 25.468494200002727,
+      "std": 4.5003296166189015,
+      "ci_low": 19.88059693499688,
+      "ci_high": 31.056391465008574,
+      "n": 5.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "mean_tardiness",
+      "mean": 0.27999999999999997,
+      "std": 0.1788854381999832,
+      "ci_low": 0.05788439158417602,
+      "ci_high": 0.5021156084158239,
+      "n": 5.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "weighted_tardiness",
+      "mean": 2.6,
+      "std": 2.1908902300206643,
+      "ci_low": -0.12034952263302756,
+      "ci_high": 5.320349522633028,
+      "n": 5.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "mean_flow_time",
+      "mean": 49.6,
+      "std": 4.33589667773576,
+      "ci_low": 44.21627319532419,
+      "ci_high": 54.98372680467581,
+      "n": 5.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "makespan",
+      "mean": 49.6,
+      "std": 4.33589667773576,
+      "ci_low": 44.21627319532419,
+      "ci_high": 54.98372680467581,
+      "n": 5.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "throughput",
+      "mean": 10.144646014211231,
+      "std": 0.9159135174173146,
+      "ci_low": 9.007389174165972,
+      "ci_high": 11.28190285425649,
+      "n": 5.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "mean_utilization",
+      "mean": 0.0,
+      "std": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 5.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "on_time_rate",
+      "mean": 0.8400000000000001,
+      "std": 0.08944271909999157,
+      "ci_low": 0.7289421957920882,
+      "ci_high": 0.951057804207912,
+      "n": 5.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "mean_waiting_time",
+      "mean": 0.0,
+      "std": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 5.0
+    }
+  ],
+  "by_policy": {
+    "fifo": {
+      "mean_tardiness": {
+        "mean": 28.99386674566868,
+        "std": 4.05712946484595,
+        "ci_low": 23.95627515311775,
+        "ci_high": 34.03145833821961,
+        "n": 5
+      },
+      "weighted_tardiness": {
+        "mean": 658.7805023605753,
+        "std": 54.71113349358049,
+        "ci_low": 590.8476576006761,
+        "ci_high": 726.7133471204744,
+        "n": 5
+      },
+      "mean_flow_time": {
+        "mean": 65.42370566115432,
+        "std": 5.766008300559584,
+        "ci_low": 58.2642607410054,
+        "ci_high": 72.58315058130323,
+        "n": 5
+      },
+      "makespan": {
+        "mean": 108.98550597453729,
+        "std": 8.982518302777617,
+        "ci_low": 97.83223638477192,
+        "ci_high": 120.13877556430266,
+        "n": 5
+      },
+      "throughput": {
+        "mean": 9.22566047592675,
+        "std": 0.7618347481501805,
+        "ci_low": 8.279717696568037,
+        "ci_high": 10.171603255285463,
+        "n": 5
+      },
+      "mean_utilization": {
+        "mean": 0.4388367185900308,
+        "std": 0.026254963947968956,
+        "ci_low": 0.4062368750816999,
+        "ci_high": 0.4714365620983617,
+        "n": 5
+      },
+      "on_time_rate": {
+        "mean": 0.02,
+        "std": 0.044721359549995794,
+        "ci_low": -0.03552890210395597,
+        "ci_high": 0.07552890210395598,
+        "n": 5
+      },
+      "mean_waiting_time": {
+        "mean": 24.332018126652436,
+        "std": 4.158131280476359,
+        "ci_low": 19.169016215880013,
+        "ci_high": 29.495020037424858,
+        "n": 5
+      }
+    },
+    "spt": {
+      "mean_tardiness": {
+        "mean": 24.049214471762912,
+        "std": 4.312678657687948,
+        "ci_low": 18.69431664669004,
+        "ci_high": 29.404112296835784,
+        "n": 5
+      },
+      "weighted_tardiness": {
+        "mean": 547.4766489857196,
+        "std": 55.30770935856163,
+        "ci_low": 478.80305745207613,
+        "ci_high": 616.1502405193631,
+        "n": 5
+      },
+      "mean_flow_time": {
+        "mean": 60.47515342060176,
+        "std": 5.2781313320581145,
+        "ci_low": 53.921487767793906,
+        "ci_high": 67.02881907340961,
+        "n": 5
+      },
+      "makespan": {
+        "mean": 118.4223024041972,
+        "std": 11.111893515467344,
+        "ci_low": 104.62506427416751,
+        "ci_high": 132.2195405342269,
+        "n": 5
+      },
+      "throughput": {
+        "mean": 8.50038580755049,
+        "std": 0.7476009377880892,
+        "ci_low": 7.572116638075646,
+        "ci_high": 9.428654977025335,
+        "n": 5
+      },
+      "mean_utilization": {
+        "mean": 0.4044757787020994,
+        "std": 0.03274290689761505,
+        "ci_low": 0.363820090010793,
+        "ci_high": 0.44513146739340576,
+        "n": 5
+      },
+      "on_time_rate": {
+        "mean": 0.04,
+        "std": 0.05477225575051662,
+        "ci_low": -0.028008738065825704,
+        "ci_high": 0.1080087380658257,
+        "n": 5
+      },
+      "mean_waiting_time": {
+        "mean": 19.77295076762439,
+        "std": 3.9926326052667824,
+        "ci_low": 14.815442603610117,
+        "ci_high": 24.730458931638665,
+        "n": 5
+      }
+    },
+    "edd": {
+      "mean_tardiness": {
+        "mean": 24.049214471762912,
+        "std": 4.312678657687948,
+        "ci_low": 18.69431664669004,
+        "ci_high": 29.404112296835784,
+        "n": 5
+      },
+      "weighted_tardiness": {
+        "mean": 547.4766489857196,
+        "std": 55.30770935856163,
+        "ci_low": 478.80305745207613,
+        "ci_high": 616.1502405193631,
+        "n": 5
+      },
+      "mean_flow_time": {
+        "mean": 60.47515342060176,
+        "std": 5.2781313320581145,
+        "ci_low": 53.921487767793906,
+        "ci_high": 67.02881907340961,
+        "n": 5
+      },
+      "makespan": {
+        "mean": 118.4223024041972,
+        "std": 11.111893515467344,
+        "ci_low": 104.62506427416751,
+        "ci_high": 132.2195405342269,
+        "n": 5
+      },
+      "throughput": {
+        "mean": 8.50038580755049,
+        "std": 0.7476009377880892,
+        "ci_low": 7.572116638075646,
+        "ci_high": 9.428654977025335,
+        "n": 5
+      },
+      "mean_utilization": {
+        "mean": 0.4044757787020994,
+        "std": 0.03274290689761505,
+        "ci_low": 0.363820090010793,
+        "ci_high": 0.44513146739340576,
+        "n": 5
+      },
+      "on_time_rate": {
+        "mean": 0.04,
+        "std": 0.05477225575051662,
+        "ci_low": -0.028008738065825704,
+        "ci_high": 0.1080087380658257,
+        "n": 5
+      },
+      "mean_waiting_time": {
+        "mean": 19.77295076762439,
+        "std": 3.9926326052667824,
+        "ci_low": 14.815442603610117,
+        "ci_high": 24.730458931638665,
+        "n": 5
+      }
+    },
+    "maskable_ppo": {
+      "mean_tardiness": {
+        "mean": 33.51127417327442,
+        "std": 10.162672617830044,
+        "ci_low": 20.892649458183634,
+        "ci_high": 46.12989888836521,
+        "n": 5
+      },
+      "weighted_tardiness": {
+        "mean": 746.190224725968,
+        "std": 191.34553794546946,
+        "ci_low": 508.60335904214594,
+        "ci_high": 983.7770904097902,
+        "n": 5
+      },
+      "mean_flow_time": {
+        "mean": 69.94111308876006,
+        "std": 10.439621645702632,
+        "ci_low": 56.97861073642235,
+        "ci_high": 82.90361544109777,
+        "n": 5
+      },
+      "makespan": {
+        "mean": 128.44347685185022,
+        "std": 17.085610925180543,
+        "ci_low": 107.2288888787366,
+        "ci_high": 149.65806482496384,
+        "n": 5
+      },
+      "throughput": {
+        "mean": 7.881615144359299,
+        "std": 0.9044904146741922,
+        "ci_low": 6.758541959737959,
+        "ci_high": 9.004688328980638,
+        "n": 5
+      },
+      "mean_utilization": {
+        "mean": 0.37498478532328405,
+        "std": 0.048457953236711475,
+        "ci_low": 0.31481628936261774,
+        "ci_high": 0.43515328128395037,
+        "n": 5
+      },
+      "on_time_rate": {
+        "mean": 0.02,
+        "std": 0.044721359549995794,
+        "ci_low": -0.03552890210395597,
+        "ci_high": 0.07552890210395598,
+        "n": 5
+      },
+      "mean_waiting_time": {
+        "mean": 28.998403447659417,
+        "std": 9.245713324326715,
+        "ci_low": 17.51833407513007,
+        "ci_high": 40.47847282018876,
+        "n": 5
+      }
+    },
+    "dqn": {
+      "mean_tardiness": {
+        "mean": 30.242566795681302,
+        "std": 4.580472989636576,
+        "ci_low": 24.555158389704793,
+        "ci_high": 35.92997520165781,
+        "n": 5
+      },
+      "weighted_tardiness": {
+        "mean": 663.6328470203098,
+        "std": 78.29774859492734,
+        "ci_low": 566.413351449579,
+        "ci_high": 760.8523425910406,
+        "n": 5
+      },
+      "mean_flow_time": {
+        "mean": 66.67456679568129,
+        "std": 5.15607160123016,
+        "ci_low": 60.272458316272946,
+        "ci_high": 73.07667527508963,
+        "n": 5
+      },
+      "makespan": {
+        "mean": 118.84662796872313,
+        "std": 10.113351750154473,
+        "ci_low": 106.28924319938527,
+        "ci_high": 131.404012738061,
+        "n": 5
+      },
+      "throughput": {
+        "mean": 8.461802291635225,
+        "std": 0.7000488117199796,
+        "ci_low": 7.592576885137199,
+        "ci_high": 9.331027698133251,
+        "n": 5
+      },
+      "mean_utilization": {
+        "mean": 0.4023407061429817,
+        "std": 0.03587699979077851,
+        "ci_low": 0.3577935271392079,
+        "ci_high": 0.4468878851467554,
+        "n": 5
+      },
+      "on_time_rate": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "n": 5
+      },
+      "mean_waiting_time": {
+        "mean": 25.468494200002727,
+        "std": 4.5003296166189015,
+        "ci_low": 19.88059693499688,
+        "ci_high": 31.056391465008574,
+        "n": 5
+      }
+    },
+    "cp_sat": {
+      "mean_tardiness": {
+        "mean": 0.27999999999999997,
+        "std": 0.1788854381999832,
+        "ci_low": 0.05788439158417602,
+        "ci_high": 0.5021156084158239,
+        "n": 5
+      },
+      "weighted_tardiness": {
+        "mean": 2.6,
+        "std": 2.1908902300206643,
+        "ci_low": -0.12034952263302756,
+        "ci_high": 5.320349522633028,
+        "n": 5
+      },
+      "mean_flow_time": {
+        "mean": 49.6,
+        "std": 4.33589667773576,
+        "ci_low": 44.21627319532419,
+        "ci_high": 54.98372680467581,
+        "n": 5
+      },
+      "makespan": {
+        "mean": 49.6,
+        "std": 4.33589667773576,
+        "ci_low": 44.21627319532419,
+        "ci_high": 54.98372680467581,
+        "n": 5
+      },
+      "throughput": {
+        "mean": 10.144646014211231,
+        "std": 0.9159135174173146,
+        "ci_low": 9.007389174165972,
+        "ci_high": 11.28190285425649,
+        "n": 5
+      },
+      "mean_utilization": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "n": 5
+      },
+      "on_time_rate": {
+        "mean": 0.8400000000000001,
+        "std": 0.08944271909999157,
+        "ci_low": 0.7289421957920882,
+        "ci_high": 0.951057804207912,
+        "n": 5
+      },
+      "mean_waiting_time": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "n": 5
+      }
+    }
+  },
+  "raw": [
+    {
+      "mean_tardiness": 23.407888822516444,
+      "weighted_tardiness": 634.912074059147,
+      "mean_flow_time": 57.05708339994469,
+      "makespan": 97.63987995946628,
+      "throughput": 10.24171681094994,
+      "mean_utilization": 0.45705720376978337,
+      "on_time_rate": 0.1,
+      "mean_waiting_time": 18.418176042461006,
+      "policy": "fifo",
+      "seed": 100.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 30.623673219045042,
+      "weighted_tardiness": 713.8456979408234,
+      "mean_flow_time": 68.24367321904504,
+      "makespan": 103.83692895829188,
+      "throughput": 9.630485127325649,
+      "mean_utilization": 0.4712004560140179,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 26.44406742567542,
+      "policy": "fifo",
+      "seed": 101.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 30.829745177522472,
+      "weighted_tardiness": 716.5739895789775,
+      "mean_flow_time": 68.44974517752249,
+      "makespan": 108.20096811960909,
+      "throughput": 9.242061484094721,
+      "mean_utilization": 0.44059076062909647,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 25.87910238628624,
+      "policy": "fifo",
+      "seed": 102.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 33.68468183093977,
+      "weighted_tardiness": 591.1376428673755,
+      "mean_flow_time": 71.30468183093976,
+      "makespan": 120.59291637022652,
+      "throughput": 8.292361028320668,
+      "mean_utilization": 0.4110595889089793,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 28.98006959100361,
+      "policy": "fifo",
+      "seed": 103.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 26.423344678319655,
+      "weighted_tardiness": 637.433107356553,
+      "mean_flow_time": 62.063344678319666,
+      "makespan": 114.6568364650927,
+      "throughput": 8.721677928942775,
+      "mean_utilization": 0.41427558362827727,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 21.9386751878359,
+      "policy": "fifo",
+      "seed": 104.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 20.283067661899594,
+      "weighted_tardiness": 559.8386486953342,
+      "mean_flow_time": 53.93226223932783,
+      "makespan": 109.0298957237878,
+      "throughput": 9.171796353298934,
+      "mean_utilization": 0.40779113816845675,
+      "on_time_rate": 0.1,
+      "mean_waiting_time": 15.484264549213725,
+      "policy": "spt",
+      "seed": 100.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 22.79885948019638,
+      "weighted_tardiness": 553.8636974929765,
+      "mean_flow_time": 60.418859480196375,
+      "makespan": 113.17136789630888,
+      "throughput": 8.836157224115476,
+      "mean_utilization": 0.43034875984808874,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 19.52664900305456,
+      "policy": "spt",
+      "seed": 101.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 20.848418206441238,
+      "weighted_tardiness": 476.71857397960116,
+      "mean_flow_time": 58.448918373207235,
+      "makespan": 111.3052423633897,
+      "throughput": 8.984302794429007,
+      "mean_utilization": 0.4286332200853252,
+      "on_time_rate": 0.1,
+      "mean_waiting_time": 17.502531260589148,
+      "policy": "spt",
+      "seed": 102.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 30.86363963487605,
+      "weighted_tardiness": 520.1755209333251,
+      "mean_flow_time": 68.48363963487604,
+      "makespan": 122.56837281917203,
+      "throughput": 8.158711558285296,
+      "mean_utilization": 0.4061005982487024,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 26.09107696511102,
+      "policy": "spt",
+      "seed": 103.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 25.452087375401295,
+      "weighted_tardiness": 626.7868038273615,
+      "mean_flow_time": 61.0920873754013,
+      "makespan": 136.03663321832752,
+      "throughput": 7.350961107623729,
+      "mean_utilization": 0.3495051771599237,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 20.26023206015351,
+      "policy": "spt",
+      "seed": 104.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 20.283067661899594,
+      "weighted_tardiness": 559.8386486953342,
+      "mean_flow_time": 53.93226223932783,
+      "makespan": 109.0298957237878,
+      "throughput": 9.171796353298934,
+      "mean_utilization": 0.40779113816845675,
+      "on_time_rate": 0.1,
+      "mean_waiting_time": 15.484264549213725,
+      "policy": "edd",
+      "seed": 100.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 22.79885948019638,
+      "weighted_tardiness": 553.8636974929765,
+      "mean_flow_time": 60.418859480196375,
+      "makespan": 113.17136789630888,
+      "throughput": 8.836157224115476,
+      "mean_utilization": 0.43034875984808874,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 19.52664900305456,
+      "policy": "edd",
+      "seed": 101.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 20.848418206441238,
+      "weighted_tardiness": 476.71857397960116,
+      "mean_flow_time": 58.448918373207235,
+      "makespan": 111.3052423633897,
+      "throughput": 8.984302794429007,
+      "mean_utilization": 0.4286332200853252,
+      "on_time_rate": 0.1,
+      "mean_waiting_time": 17.502531260589148,
+      "policy": "edd",
+      "seed": 102.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 30.86363963487605,
+      "weighted_tardiness": 520.1755209333251,
+      "mean_flow_time": 68.48363963487604,
+      "makespan": 122.56837281917203,
+      "throughput": 8.158711558285296,
+      "mean_utilization": 0.4061005982487024,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 26.09107696511102,
+      "policy": "edd",
+      "seed": 103.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 25.452087375401295,
+      "weighted_tardiness": 626.7868038273615,
+      "mean_flow_time": 61.0920873754013,
+      "makespan": 136.03663321832752,
+      "throughput": 7.350961107623729,
+      "mean_utilization": 0.3495051771599237,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 20.26023206015351,
+      "policy": "edd",
+      "seed": 104.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 25.75662791629241,
+      "weighted_tardiness": 690.3533030825981,
+      "mean_flow_time": 59.405822493720656,
+      "makespan": 123.01719556807072,
+      "throughput": 8.128944863213508,
+      "mean_utilization": 0.3591205563789594,
+      "on_time_rate": 0.1,
+      "mean_waiting_time": 21.38121989211128,
+      "policy": "maskable_ppo",
+      "seed": 100.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 29.41045214391383,
+      "weighted_tardiness": 624.2633772421248,
+      "mean_flow_time": 67.03045214391383,
+      "makespan": 115.8677515209476,
+      "throughput": 8.630529089185018,
+      "mean_utilization": 0.4248586161101465,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 25.621263349824936,
+      "policy": "maskable_ppo",
+      "seed": 101.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 23.80757146250072,
+      "weighted_tardiness": 606.2546046724716,
+      "mean_flow_time": 61.427571462500715,
+      "makespan": 121.5532352059939,
+      "throughput": 8.226848082696602,
+      "mean_utilization": 0.3889196754896559,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 20.48546010877764,
+      "policy": "maskable_ppo",
+      "seed": 102.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 42.09910173346107,
+      "weighted_tardiness": 734.1304214703086,
+      "mean_flow_time": 79.71910173346106,
+      "makespan": 123.24319107943441,
+      "throughput": 8.114038522058928,
+      "mean_utilization": 0.40253972558620477,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 36.54190551122245,
+      "policy": "maskable_ppo",
+      "seed": 103.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 46.482617610204066,
+      "weighted_tardiness": 1075.9494171623373,
+      "mean_flow_time": 82.12261761020406,
+      "makespan": 158.53601088480448,
+      "throughput": 6.307715164642438,
+      "mean_utilization": 0.29948535305145335,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 40.962168376360765,
+      "policy": "maskable_ppo",
+      "seed": 104.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 27.355013115168656,
+      "weighted_tardiness": 745.185603961839,
+      "mean_flow_time": 61.01501311516864,
+      "makespan": 116.01719556807072,
+      "throughput": 8.619411933753135,
+      "mean_utilization": 0.38242186485133656,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 21.507754516393973,
+      "policy": "dqn",
+      "seed": 100.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 26.132015700131614,
+      "weighted_tardiness": 581.590115410993,
+      "mean_flow_time": 63.75201570013162,
+      "makespan": 108.8677515209476,
+      "throughput": 9.18545653813367,
+      "mean_utilization": 0.4493839442877377,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 22.105621991177067,
+      "policy": "dqn",
+      "seed": 101.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 27.572205347947623,
+      "weighted_tardiness": 714.2373791277889,
+      "mean_flow_time": 65.19220534794762,
+      "makespan": 111.0532352059939,
+      "throughput": 9.004690391460354,
+      "mean_utilization": 0.42530338553203506,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 23.00528351277141,
+      "policy": "dqn",
+      "seed": 102.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 36.628876717262,
+      "weighted_tardiness": 578.0622034049703,
+      "mean_flow_time": 74.24887671726201,
+      "makespan": 125.36701278266506,
+      "throughput": 7.976579945584167,
+      "mean_utilization": 0.39675439951093044,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 30.530937004716215,
+      "policy": "dqn",
+      "seed": 103.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 33.524723097896604,
+      "weighted_tardiness": 699.0889331959572,
+      "mean_flow_time": 69.1647230978966,
+      "makespan": 132.92794476593832,
+      "throughput": 7.522872649244794,
+      "mean_utilization": 0.3578399365328687,
+      "on_time_rate": 0.0,
+      "mean_waiting_time": 30.19287397495497,
+      "policy": "dqn",
+      "seed": 104.0,
+      "cp_sat_status": "",
+      "cp_sat_proven_optimal": null
+    },
+    {
+      "mean_tardiness": 0.2,
+      "weighted_tardiness": 3.0,
+      "mean_flow_time": 52.0,
+      "makespan": 52.0,
+      "throughput": 9.615384615384617,
+      "mean_utilization": 0.0,
+      "on_time_rate": 0.8,
+      "mean_waiting_time": 0.0,
+      "policy": "cp_sat",
+      "seed": 100.0,
+      "cp_sat_status": "optimal",
+      "cp_sat_proven_optimal": "True"
+    },
+    {
+      "mean_tardiness": 0.4,
+      "weighted_tardiness": 2.0,
+      "mean_flow_time": 44.0,
+      "makespan": 44.0,
+      "throughput": 11.363636363636363,
+      "mean_utilization": 0.0,
+      "on_time_rate": 0.8,
+      "mean_waiting_time": 0.0,
+      "policy": "cp_sat",
+      "seed": 101.0,
+      "cp_sat_status": "optimal",
+      "cp_sat_proven_optimal": "True"
+    },
+    {
+      "mean_tardiness": 0.4,
+      "weighted_tardiness": 2.0,
+      "mean_flow_time": 46.0,
+      "makespan": 46.0,
+      "throughput": 10.869565217391305,
+      "mean_utilization": 0.0,
+      "on_time_rate": 0.8,
+      "mean_waiting_time": 0.0,
+      "policy": "cp_sat",
+      "seed": 102.0,
+      "cp_sat_status": "optimal",
+      "cp_sat_proven_optimal": "True"
+    },
+    {
+      "mean_tardiness": 0.0,
+      "weighted_tardiness": 0.0,
+      "mean_flow_time": 52.0,
+      "makespan": 52.0,
+      "throughput": 9.615384615384617,
+      "mean_utilization": 0.0,
+      "on_time_rate": 1.0,
+      "mean_waiting_time": 0.0,
+      "policy": "cp_sat",
+      "seed": 103.0,
+      "cp_sat_status": "optimal",
+      "cp_sat_proven_optimal": "True"
+    },
+    {
+      "mean_tardiness": 0.4,
+      "weighted_tardiness": 6.0,
+      "mean_flow_time": 54.0,
+      "makespan": 54.0,
+      "throughput": 9.25925925925926,
+      "mean_utilization": 0.0,
+      "on_time_rate": 0.8,
+      "mean_waiting_time": 0.0,
+      "policy": "cp_sat",
+      "seed": 104.0,
+      "cp_sat_status": "optimal",
+      "cp_sat_proven_optimal": "True"
+    }
+  ],
+  "improvement_vs_fifo": [
+    {
+      "policy": "spt",
+      "metric": "mean_tardiness",
+      "fifo_mean": 28.99386674566868,
+      "policy_mean": 24.049214471762912,
+      "pct_improvement_vs_fifo": 17.054131886856506
+    },
+    {
+      "policy": "spt",
+      "metric": "weighted_tardiness",
+      "fifo_mean": 658.7805023605753,
+      "policy_mean": 547.4766489857196,
+      "pct_improvement_vs_fifo": 16.89543831003287
+    },
+    {
+      "policy": "spt",
+      "metric": "mean_flow_time",
+      "fifo_mean": 65.42370566115432,
+      "policy_mean": 60.47515342060176,
+      "pct_improvement_vs_fifo": 7.563851956326571
+    },
+    {
+      "policy": "spt",
+      "metric": "makespan",
+      "fifo_mean": 108.98550597453729,
+      "policy_mean": 118.4223024041972,
+      "pct_improvement_vs_fifo": -8.658762782515927
+    },
+    {
+      "policy": "spt",
+      "metric": "throughput",
+      "fifo_mean": 9.22566047592675,
+      "policy_mean": 8.50038580755049,
+      "pct_improvement_vs_fifo": -7.86149317188484
+    },
+    {
+      "policy": "spt",
+      "metric": "mean_utilization",
+      "fifo_mean": 0.4388367185900308,
+      "policy_mean": 0.4044757787020994,
+      "pct_improvement_vs_fifo": -7.830005656393589
+    },
+    {
+      "policy": "spt",
+      "metric": "on_time_rate",
+      "fifo_mean": 0.02,
+      "policy_mean": 0.04,
+      "pct_improvement_vs_fifo": 100.0
+    },
+    {
+      "policy": "spt",
+      "metric": "mean_waiting_time",
+      "fifo_mean": 24.332018126652436,
+      "policy_mean": 19.77295076762439,
+      "pct_improvement_vs_fifo": 18.736905978358628
+    },
+    {
+      "policy": "edd",
+      "metric": "mean_tardiness",
+      "fifo_mean": 28.99386674566868,
+      "policy_mean": 24.049214471762912,
+      "pct_improvement_vs_fifo": 17.054131886856506
+    },
+    {
+      "policy": "edd",
+      "metric": "weighted_tardiness",
+      "fifo_mean": 658.7805023605753,
+      "policy_mean": 547.4766489857196,
+      "pct_improvement_vs_fifo": 16.89543831003287
+    },
+    {
+      "policy": "edd",
+      "metric": "mean_flow_time",
+      "fifo_mean": 65.42370566115432,
+      "policy_mean": 60.47515342060176,
+      "pct_improvement_vs_fifo": 7.563851956326571
+    },
+    {
+      "policy": "edd",
+      "metric": "makespan",
+      "fifo_mean": 108.98550597453729,
+      "policy_mean": 118.4223024041972,
+      "pct_improvement_vs_fifo": -8.658762782515927
+    },
+    {
+      "policy": "edd",
+      "metric": "throughput",
+      "fifo_mean": 9.22566047592675,
+      "policy_mean": 8.50038580755049,
+      "pct_improvement_vs_fifo": -7.86149317188484
+    },
+    {
+      "policy": "edd",
+      "metric": "mean_utilization",
+      "fifo_mean": 0.4388367185900308,
+      "policy_mean": 0.4044757787020994,
+      "pct_improvement_vs_fifo": -7.830005656393589
+    },
+    {
+      "policy": "edd",
+      "metric": "on_time_rate",
+      "fifo_mean": 0.02,
+      "policy_mean": 0.04,
+      "pct_improvement_vs_fifo": 100.0
+    },
+    {
+      "policy": "edd",
+      "metric": "mean_waiting_time",
+      "fifo_mean": 24.332018126652436,
+      "policy_mean": 19.77295076762439,
+      "pct_improvement_vs_fifo": 18.736905978358628
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "mean_tardiness",
+      "fifo_mean": 28.99386674566868,
+      "policy_mean": 33.51127417327442,
+      "pct_improvement_vs_fifo": -15.58056214865024
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "weighted_tardiness",
+      "fifo_mean": 658.7805023605753,
+      "policy_mean": 746.190224725968,
+      "pct_improvement_vs_fifo": -13.26841369047534
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "mean_flow_time",
+      "fifo_mean": 65.42370566115432,
+      "policy_mean": 69.94111308876006,
+      "pct_improvement_vs_fifo": -6.904847993481944
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "makespan",
+      "fifo_mean": 108.98550597453729,
+      "policy_mean": 128.44347685185022,
+      "pct_improvement_vs_fifo": -17.85372348673499
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "throughput",
+      "fifo_mean": 9.22566047592675,
+      "policy_mean": 7.881615144359299,
+      "pct_improvement_vs_fifo": -14.568554035503208
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "mean_utilization",
+      "fifo_mean": 0.4388367185900308,
+      "policy_mean": 0.37498478532328405,
+      "pct_improvement_vs_fifo": -14.550271333698126
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "on_time_rate",
+      "fifo_mean": 0.02,
+      "policy_mean": 0.02,
+      "pct_improvement_vs_fifo": 0.0
+    },
+    {
+      "policy": "maskable_ppo",
+      "metric": "mean_waiting_time",
+      "fifo_mean": 24.332018126652436,
+      "policy_mean": 28.998403447659417,
+      "pct_improvement_vs_fifo": -19.177962537746044
+    },
+    {
+      "policy": "dqn",
+      "metric": "mean_tardiness",
+      "fifo_mean": 28.99386674566868,
+      "policy_mean": 30.242566795681302,
+      "pct_improvement_vs_fifo": -4.30677308744672
+    },
+    {
+      "policy": "dqn",
+      "metric": "weighted_tardiness",
+      "fifo_mean": 658.7805023605753,
+      "policy_mean": 663.6328470203098,
+      "pct_improvement_vs_fifo": -0.7365647043814061
+    },
+    {
+      "policy": "dqn",
+      "metric": "mean_flow_time",
+      "fifo_mean": 65.42370566115432,
+      "policy_mean": 66.67456679568129,
+      "pct_improvement_vs_fifo": -1.9119386801559255
+    },
+    {
+      "policy": "dqn",
+      "metric": "makespan",
+      "fifo_mean": 108.98550597453729,
+      "policy_mean": 118.84662796872313,
+      "pct_improvement_vs_fifo": -9.048104063020755
+    },
+    {
+      "policy": "dqn",
+      "metric": "throughput",
+      "fifo_mean": 9.22566047592675,
+      "policy_mean": 8.461802291635225,
+      "pct_improvement_vs_fifo": -8.279712723926066
+    },
+    {
+      "policy": "dqn",
+      "metric": "mean_utilization",
+      "fifo_mean": 0.4388367185900308,
+      "policy_mean": 0.4023407061429817,
+      "pct_improvement_vs_fifo": -8.316535718412473
+    },
+    {
+      "policy": "dqn",
+      "metric": "on_time_rate",
+      "fifo_mean": 0.02,
+      "policy_mean": 0.0,
+      "pct_improvement_vs_fifo": -100.0
+    },
+    {
+      "policy": "dqn",
+      "metric": "mean_waiting_time",
+      "fifo_mean": 24.332018126652436,
+      "policy_mean": 25.468494200002727,
+      "pct_improvement_vs_fifo": -4.67070206603798
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "mean_tardiness",
+      "fifo_mean": 28.99386674566868,
+      "policy_mean": 0.27999999999999997,
+      "pct_improvement_vs_fifo": 99.03427851670791
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "weighted_tardiness",
+      "fifo_mean": 658.7805023605753,
+      "policy_mean": 2.6,
+      "pct_improvement_vs_fifo": 99.60533136747618
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "mean_flow_time",
+      "fifo_mean": 65.42370566115432,
+      "policy_mean": 49.6,
+      "pct_improvement_vs_fifo": 24.18650166823205
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "makespan",
+      "fifo_mean": 108.98550597453729,
+      "policy_mean": 49.6,
+      "pct_improvement_vs_fifo": 54.48936117102742
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "throughput",
+      "fifo_mean": 9.22566047592675,
+      "policy_mean": 10.144646014211231,
+      "pct_improvement_vs_fifo": 9.961189669644394
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "mean_utilization",
+      "fifo_mean": 0.4388367185900308,
+      "policy_mean": 0.0,
+      "pct_improvement_vs_fifo": -100.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "on_time_rate",
+      "fifo_mean": 0.02,
+      "policy_mean": 0.8400000000000001,
+      "pct_improvement_vs_fifo": 4100.0
+    },
+    {
+      "policy": "cp_sat",
+      "metric": "mean_waiting_time",
+      "fifo_mean": 24.332018126652436,
+      "policy_mean": 0.0,
+      "pct_improvement_vs_fifo": 100.0
+    }
+  ],
+  "experiment": {
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "policies_evaluated": [
+      "cp_sat",
+      "dqn",
+      "edd",
+      "fifo",
+      "maskable_ppo",
+      "spt"
+    ],
+    "incomplete": [],
+    "n_rows": 30,
+    "tables": {
+      "raw": "results\\tables\\raw_metrics.csv",
+      "summary": "results\\tables\\summary_metrics.csv",
+      "improvement_vs_fifo": "results\\tables\\improvement_vs_fifo.csv"
+    },
+    "best_by_weighted_tardiness": {
+      "policy": "cp_sat",
+      "mean": 2.6,
+      "ci_low": -0.12034952263302756,
+      "ci_high": 5.320349522633028
+    },
+    "best_stochastic_weighted_tardiness": {
+      "policy": "spt",
+      "mean": 547.4766489857196,
+      "ci_low": 478.80305745207613,
+      "ci_high": 616.1502405193631
+    }
+  },
+  "policies": [
+    "fifo",
+    "spt",
+    "edd",
+    "maskable_ppo",
+    "dqn",
+    "cp_sat"
+  ],
+  "metrics": [
+    {
+      "id": "weighted_tardiness",
+      "label": "Weighted tardiness",
+      "lowerBetter": true
+    },
+    {
+      "id": "makespan",
+      "label": "Makespan",
+      "lowerBetter": true
+    },
+    {
+      "id": "mean_tardiness",
+      "label": "Mean tardiness",
+      "lowerBetter": true
+    },
+    {
+      "id": "on_time_rate",
+      "label": "On-time rate",
+      "lowerBetter": false
+    },
+    {
+      "id": "mean_utilization",
+      "label": "Utilization",
+      "lowerBetter": false
+    },
+    {
+      "id": "throughput",
+      "label": "Throughput",
+      "lowerBetter": false
+    },
+    {
+      "id": "mean_waiting_time",
+      "label": "Waiting time",
+      "lowerBetter": true
+    },
+    {
+      "id": "mean_flow_time",
+      "label": "Flow time",
+      "lowerBetter": true
+    }
+  ],
+  "policy_meta": {
+    "fifo": {
+      "name": "FIFO",
+      "family": "Heuristic",
+      "blurb": "Serve the lot waiting longest at the machine."
+    },
+    "spt": {
+      "name": "SPT",
+      "family": "Heuristic",
+      "blurb": "Prefer shorter remaining processing work."
+    },
+    "edd": {
+      "name": "EDD",
+      "family": "Heuristic",
+      "blurb": "Prioritize earliest due dates and higher priority lots."
+    },
+    "maskable_ppo": {
+      "name": "MaskablePPO",
+      "family": "Reinforcement Learning",
+      "blurb": "On-policy RL with invalid-action masking."
+    },
+    "dqn": {
+      "name": "DQN",
+      "family": "Reinforcement Learning",
+      "blurb": "Off-policy RL with valid-action Q selection."
+    },
+    "cp_sat": {
+      "name": "CP-SAT",
+      "family": "Mathematical Optimization",
+      "blurb": "Exact/feasible solver on a small deterministic model."
+    }
+  }
+}

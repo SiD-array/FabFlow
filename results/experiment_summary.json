@@ -1,0 +1,36 @@
+{
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "policies_evaluated": [
+    "cp_sat",
+    "dqn",
+    "edd",
+    "fifo",
+    "maskable_ppo",
+    "spt"
+  ],
+  "incomplete": [],
+  "n_rows": 30,
+  "tables": {
+    "raw": "results\\tables\\raw_metrics.csv",
+    "summary": "results\\tables\\summary_metrics.csv",
+    "improvement_vs_fifo": "results\\tables\\improvement_vs_fifo.csv"
+  },
+  "best_by_weighted_tardiness": {
+    "policy": "cp_sat",
+    "mean": 2.6,
+    "ci_low": -0.12034952263302756,
+    "ci_high": 5.320349522633028
+  },
+  "best_stochastic_weighted_tardiness": {
+    "policy": "spt",
+    "mean": 547.4766489857196,
+    "ci_low": 478.80305745207613,
+    "ci_high": 616.1502405193631
+  }
+}

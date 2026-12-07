@@ -1,0 +1,115 @@
+# Default fab configuration — sized for fast iteration and reproducible demos
+seed: 42
+
+fab:
+  stations:
+    - name: lithography
+      n_machines: 2
+      mean_proc_time: 8.0
+      std_proc_time: 1.0
+      setup_base: 2.0
+      breakdown_mean_ttf: 200.0   # mean time to failure
+      breakdown_mean_repair: 15.0
+    - name: etch
+      n_machines: 2
+      mean_proc_time: 6.0
+      std_proc_time: 0.8
+      setup_base: 1.5
+      breakdown_mean_ttf: 180.0
+      breakdown_mean_repair: 12.0
+    - name: deposition
+      n_machines: 2
+      mean_proc_time: 10.0
+      std_proc_time: 1.2
+      setup_base: 2.5
+      breakdown_mean_ttf: 220.0
+      breakdown_mean_repair: 18.0
+    - name: metrology
+      n_machines: 1
+      mean_proc_time: 4.0
+      std_proc_time: 0.5
+      setup_base: 1.0
+      breakdown_mean_ttf: 300.0
+      breakdown_mean_repair: 10.0
+
+  # Re-entrant route: lithography revisited after deposition
+  routes:
+    standard:
+      - lithography
+      - etch
+      - deposition
+      - lithography   # re-entrant
+      - metrology
+    short:
+      - lithography
+      - etch
+      - metrology
+
+  lots:
+    n_lots: 12
+    arrival_interval: 5.0
+    priority_levels: [1, 2, 3]          # 3 = highest
+    due_date_slack_factor: 1.15          # due = release + slack * total_proc (tight → nontrivial tardiness)
+    route_mix:
+      standard: 0.75
+      short: 0.25
+    # Sequence-dependent setup multiplier keyed by (prev_lot_family, next_lot_family)
+    families: [A, B, C]
+
+  sim_horizon: 500.0
+  enable_breakdowns: true
+  enable_setups: true
+
+reward:
+  mode: balanced   # tardiness | balanced
+  weights:
+    tardiness: 1.0
+    throughput: 0.5
+    waiting: 0.1
+    utilization: 0.2
+    setup: 0.15
+  tardiness_penalty: 1.0
+  completion_bonus: 5.0
+  idle_penalty: 0.01
+
+training:
+  algo: maskable_ppo
+  total_timesteps: 50000
+  n_envs: 4
+  learning_rate: 0.0003
+  n_steps: 256
+  batch_size: 64
+  gamma: 0.99
+  ent_coef: 0.01
+  checkpoint_freq: 10000
+  eval_freq: 5000
+  n_eval_episodes: 5
+  seeds: [0, 1, 2]
+
+dqn:
+  total_timesteps: 50000
+  learning_rate: 0.0001
+  buffer_size: 20000
+  learning_starts: 1000
+  batch_size: 64
+  gamma: 0.99
+  exploration_fraction: 0.3
+  exploration_final_eps: 0.05
+  target_update_interval: 500
+  seeds: [0, 1, 2]
+
+evaluation:
+  n_seeds: 10
+  seeds: [100, 101, 102, 103, 104, 105, 106, 107, 108, 109]
+  policies: [fifo, spt, edd, maskable_ppo, dqn, cp_sat]
+  confidence: 0.95
+
+cp_sat:
+  # Smaller deterministic instance for exact/feasible OR baseline
+  n_lots: 6
+  time_limit_s: 30
+  objective: weighted_tardiness  # makespan | weighted_tardiness
+
+mlflow:
+  tracking_uri: mlruns
+  experiment_name: fabflow-scheduling

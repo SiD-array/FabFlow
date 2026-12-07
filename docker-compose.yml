@@ -1,0 +1,12 @@
+services:
+  fabflow:
+    build: .
+    volumes:
+      - ./:/app
+      - ./models:/app/models
+      - ./results:/app/results
+      - ./mlruns:/app/mlruns
+    environment:
+      - PYTHONPATH=/app
+      - MPLBACKEND=Agg
+    command: pytest -q
